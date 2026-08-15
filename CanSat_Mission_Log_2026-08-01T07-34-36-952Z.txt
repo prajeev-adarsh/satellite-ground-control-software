@@ -1,0 +1,42 @@
+=================================================================
+           CANSAT GROUND CONTROL SOFTWARE MISSION LOG             
+=================================================================
+Export Timestamp: 2026-08-01T07:34:36.936Z
+Team Identifier:  2026
+Connection State: SIMULATION
+Total Packets:    184
+Uptime Duration:  1047s
+-----------------------------------------------------------------
+
+--- MISSION STATE TRANSITIONS & EVENTS ---
+[2026-08-01T07:31:32.684Z] [INFO] Telemetry and packet history cleared. Error Code: 0000 (Nominal)
+[2026-08-01T07:32:03.786Z] [INFO] Command dispatched: CMD,2026,DEPLOY_PARACHUTE,SEPARATION [PENDING]
+[2026-08-01T07:32:03.786Z] [CRITICAL] Error [SERIAL_WRITE_ERROR] (WebSerialService): Cannot write command: serial port is not connected.
+[2026-08-01T07:32:03.797Z] [CRITICAL] Command dispatched: CMD,2026,DEPLOY_PARACHUTE,SEPARATION [FAILED]
+[2026-08-01T07:32:03.797Z] [CRITICAL] Error [SERIAL_WRITE_ERROR] (CommandService): Failed to dispatch command: CMD,2026,DEPLOY_PARACHUTE,SEPARATION
+[2026-08-01T07:32:04.323Z] [CRITICAL] Mission Error Code updated: 0010 (Separation Failure)
+[2026-08-01T07:32:30.002Z] [INFO] Command dispatched: CMD,2026,DEPLOY_PARACHUTE,PARACHUTE [PENDING]
+[2026-08-01T07:32:30.002Z] [CRITICAL] Error [SERIAL_WRITE_ERROR] (WebSerialService): Cannot write command: serial port is not connected.
+[2026-08-01T07:32:30.010Z] [CRITICAL] Command dispatched: CMD,2026,DEPLOY_PARACHUTE,PARACHUTE [FAILED]
+[2026-08-01T07:32:30.010Z] [CRITICAL] Error [SERIAL_WRITE_ERROR] (CommandService): Failed to dispatch command: CMD,2026,DEPLOY_PARACHUTE,PARACHUTE
+[2026-08-01T07:32:43.505Z] [INFO] Command dispatched: CMD,2026,SIM_ENABLE,REDUNDANT [PENDING]
+[2026-08-01T07:32:43.505Z] [CRITICAL] Error [SERIAL_WRITE_ERROR] (WebSerialService): Cannot write command: serial port is not connected.
+[2026-08-01T07:32:43.510Z] [CRITICAL] Command dispatched: CMD,2026,SIM_ENABLE,REDUNDANT [FAILED]
+[2026-08-01T07:32:43.510Z] [CRITICAL] Error [SERIAL_WRITE_ERROR] (CommandService): Failed to dispatch command: CMD,2026,SIM_ENABLE,REDUNDANT
+
+--- COMMAND DISPATCH HISTORY ---
+[2026-08-01T07:32:43.505Z] CMD: CMD,2026,SIM_ENABLE,REDUNDANT | Status: FAILED
+[2026-08-01T07:32:30.002Z] CMD: CMD,2026,DEPLOY_PARACHUTE,PARACHUTE | Status: FAILED
+[2026-08-01T07:32:03.786Z] CMD: CMD,2026,DEPLOY_PARACHUTE,SEPARATION | Status: FAILED
+
+--- SUBSYSTEM LOGGED ERRORS ---
+[2026-08-01T07:32:43.510Z] [SERIAL_WRITE_ERROR] (CommandService): Failed to dispatch command: CMD,2026,SIM_ENABLE,REDUNDANT
+[2026-08-01T07:32:43.505Z] [SERIAL_WRITE_ERROR] (WebSerialService): Cannot write command: serial port is not connected.
+[2026-08-01T07:32:30.010Z] [SERIAL_WRITE_ERROR] (CommandService): Failed to dispatch command: CMD,2026,DEPLOY_PARACHUTE,PARACHUTE
+[2026-08-01T07:32:30.002Z] [SERIAL_WRITE_ERROR] (WebSerialService): Cannot write command: serial port is not connected.
+[2026-08-01T07:32:03.797Z] [SERIAL_WRITE_ERROR] (CommandService): Failed to dispatch command: CMD,2026,DEPLOY_PARACHUTE,SEPARATION
+[2026-08-01T07:32:03.786Z] [SERIAL_WRITE_ERROR] (WebSerialService): Cannot write command: serial port is not connected.
+
+=================================================================
+                      END OF MISSION LOG                         
+=================================================================
